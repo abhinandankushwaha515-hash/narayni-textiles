@@ -1,0 +1,49 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #ff4081;
+  color: white;
+  padding: 20px;
+  border-radius: 0 0 30px 30px;
+}
+
+.gallery h2, .order h2 {
+  color: #e91e63;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px;
+}
+
+.images img {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+footer {
+  background: #ffe4ec;
+  padding: 15px;
+  margin-top: 20px;
+  color: #333;
+}
